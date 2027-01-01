@@ -1,0 +1,20 @@
+{
+  "name": "Aman-Md Bot",
+  "description": "SESSION ID GENERATOR FOR WHATSAPP BOTS",
+  "keywords": [
+    "@Aman-Md"
+  ],
+  "success_url": "/",
+  "buildpacks": [
+    {
+      "url": "https://github.com/heroku/heroku-buildpack-nodejs#latest"
+    }
+  ],
+  "env": {
+    "MESSAGE": {
+      "description": "Msg Attached With Session ID",
+      "value": "𝐀𝐦𝐚𝐧-𝐌𝐝",
+      "required": false
+    }
+  }
+}
